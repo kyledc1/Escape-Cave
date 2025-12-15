@@ -12,7 +12,6 @@
 // ---------------------------------------------------
 // 04/17/2024              KDC                  created
 
-// test hello 123
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Label;
